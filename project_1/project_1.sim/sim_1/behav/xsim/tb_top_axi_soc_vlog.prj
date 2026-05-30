@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "C:/Xilinx/2025.1/Vivado/data/rsb/busdef" \
+"../../../../../axi_bus_monitor.v" \
+"../../../../../axi_interconnect.v" \
+"../../../../../axi_master_tbgen.v" \
+"../../../../../axi_slave_mem.v" \
+"../../../../../led_status.v" \
+"../../../../../perf_to_uart.v" \
+"../../../../../top_axi_soc.v" \
+"../../../../../tb_top_axi_soc.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

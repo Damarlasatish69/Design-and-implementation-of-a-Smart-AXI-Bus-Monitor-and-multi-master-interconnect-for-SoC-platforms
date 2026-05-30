@@ -1,0 +1,39 @@
+Design and implementation of a Smart AXI Bus Monitor and multi-master interconnect for SoC platforms.
+
+
+
+Abstract: The primary objective of this project is to design, implement, and validate an intelligent on-chip bus monitor for Advanced eXtensible Interface (AXI) based System-on-Chip (SoC) architectures. The proposed system implements a parameterizable AXI4 interconnect in pure Verilog and integrates a hardware Smart Bus Monitor that captures and analyzes live AXI transactions across all five AXI channels (AW, W, B, AR, R). The design supports high-performance 64-bit (or 128-bit, configurable) data paths, multi-master/multi-slave operation with a round-robin arbiter, hardware performance counters for throughput and latency, and a protocol violation detector that flags AXI handshaking or burst errors in real time. The entire design is synthesizable in Xilinx Vivado and has been tailored for mid-range FPGAs (Artix-7 / Zynq) while remaining scalable to larger devices. A lightweight on-board debug interface (UART + LED indicators) reports live metrics and error conditions for demonstrations. This work provides a practical tool for SoC designers and researchers to observe transaction-level behavior, identify bottlenecks, and validate AXI protocol conformance on FPGA platforms, enabling improved performance tuning and reliable integration of accelerators, memory controllers, and peripherals.
+
+1 — Module list (advanced & complete)
+
+Top-level project name: axi64_128_bus_monitor (parameterized)
+
+Source files (suggested Vivado file structure src/ and tb/):
+
+src/
+
+top_axi_soc.v — top-level module tying everything together
+
+axi_interconnect.v — multi-master multi-slave interconnect + channel multiplexing
+
+axi_arbiter.v — round-robin arbiter for masters
+
+axi_master_tbgen.v — simple AXI master generator (for TB/demo) — synthesizable stimulus for demo (also useful in HW demos)
+
+axi_slave_mem.v — simple on-chip memory slave (SRAM) with AXI interface
+
+axi_bus_monitor.v — Smart Bus Monitor capturing transactions and protocol violations
+
+axi_perf_analyzer.v — hardware counters / registers for latency/throughput metrics
+
+low_power_ctrl.v — simple gating logic (control signals to reduce toggling)
+
+uart_tx.v — UART transmitter to stream monitor metrics to PC terminal
+
+led_status.v — LED status driver (optional)
+
+utils.v — small utility macros/parameters (optional)
+
+tb/
+
+tb_top_axi_soc.v — testbench to simulate the system (stimulus + monitor output display)

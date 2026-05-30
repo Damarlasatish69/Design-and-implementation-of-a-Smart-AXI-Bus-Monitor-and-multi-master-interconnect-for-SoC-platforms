@@ -1,0 +1,13 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_bus_monitor.v,1761219673,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_interconnect.v,,axi_bus_monitor,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_interconnect.v,1761213045,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_master_tbgen.v,,axi_interconnect,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_master_tbgen.v,1761211820,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_slave_mem.v,,axi_master_tbgen,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/axi_slave_mem.v,1761220899,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/led_status.v,,axi_slave_mem,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/led_status.v,1761213304,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/perf_to_uart.v,,led_status,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/perf_to_uart.v,1761214557,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/top_axi_soc.v,,perf_to_uart,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/tb_top_axi_soc.v,1761221825,verilog,,,,tb_top_axi_soc,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/SATHISH VLSI Projects/AXI4 Bus Architexture/top_axi_soc.v,1761219582,verilog,,D:/SATHISH VLSI Projects/AXI4 Bus Architexture/tb_top_axi_soc.v,,top_axi_soc,,,C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
